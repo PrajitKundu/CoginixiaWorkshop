@@ -1,2 +1,2 @@
 # CoginixiaWorkshop
-Baking app project built using RestAPI
+Banking app project built using RestAPI
